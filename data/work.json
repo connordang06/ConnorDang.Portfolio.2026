@@ -67,6 +67,33 @@
       "image": "/work-images/johnny-joestar.png",
       "title": "Johnny Joestar",
       "description": "Illustrator work of Johnny Joestar from Steel Ball Run"
+    },
+    {
+      "title": "Orchid",
+      "image": "/work-images/orchid.png",
+      "description": "Quick 10 minute poster challenge that I made using textures from pictures I took at my school's library"
+    },
+    {
+      "title": "Shell",
+      "image": "/work-images/shell.png"
+    },
+    {
+      "title": "Cafe Menu",
+      "image": "/work-images/jr-cafe-menu.png",
+      "description": "Menu I made for a cafe hosted for a school event"
+    },
+    {
+      "title": "Creatives in Fashion Handout Flyer",
+      "image": "/work-images/cif-qr.png",
+      "description": "Promotional flyer graphic for UCSB's Creatives in Fashion"
+    },
+    {
+      "title": "Creatives in Fashion Meeting 1",
+      "image": "/work-images/cif-gm1.png"
+    },
+    {
+      "title": "Creatives in Fashion Meeting 2",
+      "image": "/work-images/cif-gm2-v2.png"
     }
   ]
 }
